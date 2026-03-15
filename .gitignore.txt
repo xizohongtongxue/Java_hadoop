@@ -1,0 +1,9 @@
+# Maven 输出目录
+target/
+
+# IDE 配置文件（可选）
+.idea/
+*.iml
+.classpath
+.project
+.settings/
